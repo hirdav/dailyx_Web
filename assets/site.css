@@ -132,6 +132,7 @@ h3 { font-size: clamp(1.6rem, 2.6vw, 2rem); line-height: 1.1; }
   position: relative; padding: 0 0.1em;
 }
 .site-nav a.btn { color: #fff; padding: 0.45em 1em 0.5em; }
+.site-nav a.btn.amber { color: var(--ink); }
 .site-nav a:not(.btn)::after {
   content: ''; position: absolute; left: 0; right: 0; bottom: -4px; height: 6px;
   background: var(--amber); border-radius: var(--wobble);
@@ -396,6 +397,10 @@ section { position: relative; }
   .logo { height: 38px; }
   .site-nav a { font-size: 1.25rem; }
   .site-nav .btn { display: none; }
+  .site-nav ul { gap: 0.75rem; }
+  .site-nav a { white-space: nowrap; }
+  .site-nav li:first-child { display: none; }
+  .site-nav a.btn.web { display: inline-flex; font-size: 1rem; padding: 0.4em 0.6em 0.45em; }
   .card { rotate: 0deg; }
   .site-footer .wrap { justify-content: center; text-align: center; }
   .site-footer nav { justify-content: center; width: 100%; }
@@ -503,7 +508,8 @@ section { position: relative; }
   .hint { display: none; }
 }
 @media (max-width: 640px) {
-  .theme-toggle { width: 44px; height: 44px; }
+  .theme-toggle { width: 40px; height: 40px; }
+  .site-header .wrap { gap: 0.5rem; }
   .site-nav ul { gap: 0.7rem; }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -797,3 +803,8 @@ section .medal { color: var(--text); }
 .check input { flex: none; width: 24px; height: 24px; margin-top: 2px; accent-color: var(--purple); }
 .linkish { font: inherit; color: var(--accent); background: none; border: 0; padding: 0; text-decoration: underline; cursor: pointer; }
 @media (max-width: 640px) { .form-card { rotate: 0deg; } }
+
+@media (max-width: 640px) {
+  .brand img { height: 34px; }
+  .brand span { font-size: 1.7rem; }
+}
